@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JUMKA Luxe — Sign In</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="stage">
+
+  <!-- LEFT: BRAND PANEL -->
+  <div class="brand-panel">
+    <div>
+      <div class="brand-mark">
+        <p class="word">Jumka</p>
+        <p class="word">Luxe</p>
+      </div>
+      <div class="brand-rule"></div>
+      <p class="brand-copy">Traditional gold craftsmanship, reimagined for the way you live now. Sign in to view your saved pieces and orders.</p>
+    </div>
+
+    <div class="jhumka-wrap">
+      <div class="jhumka-glow" aria-hidden="true"></div>
+      <svg id="jhumkaIcon" class="jhumka-swing" width="150" height="250" viewBox="0 0 150 250" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#f3e0ab"/>
+            <stop offset="0.5" stop-color="#d4af6a"/>
+            <stop offset="1" stop-color="#a8762f"/>
+          </linearGradient>
+          <linearGradient id="goldGradSoft" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#e6cd94"/>
+            <stop offset="1" stop-color="#b8873f"/>
+          </linearGradient>
+          <radialGradient id="rubyGrad" cx="0.35" cy="0.3" r="0.8">
+            <stop offset="0" stop-color="#e8877c"/>
+            <stop offset="0.55" stop-color="#b8443f"/>
+            <stop offset="1" stop-color="#7a2226"/>
+          </radialGradient>
+          <radialGradient id="emeraldGrad" cx="0.35" cy="0.3" r="0.8">
+            <stop offset="0" stop-color="#a9caa0"/>
+            <stop offset="0.55" stop-color="#4c7d52"/>
+            <stop offset="1" stop-color="#274f34"/>
+          </radialGradient>
+          <radialGradient id="pearlGrad" cx="0.35" cy="0.3" r="0.8">
+            <stop offset="0" stop-color="#fdf8ee"/>
+            <stop offset="0.6" stop-color="#e9dcc2"/>
+            <stop offset="1" stop-color="#c3ac86"/>
+          </radialGradient>
+          <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%">
+            <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#170b1c" flood-opacity="0.5"/>
+          </filter>
+        </defs>
+
+        <g filter="url(#softShadow)">
+          <!-- hook -->
+          <path d="M75 4 q10 0 10 11 q0 9 -10 9" fill="none" stroke="url(#goldGrad)" stroke-width="2.6" stroke-linecap="round"/>
+          <line x1="75" y1="24" x2="75" y2="34" stroke="url(#goldGrad)" stroke-width="2"/>
+
+          <!-- top stud (kempu stone) -->
+          <circle cx="75" cy="42" r="10" fill="url(#rubyGrad)" stroke="url(#goldGrad)" stroke-width="2"/>
+          <circle cx="72" cy="39" r="2" fill="#ffffff" opacity="0.55"/>
+
+          <!-- connecting chain -->
+          <line x1="75" y1="52" x2="75" y2="60" stroke="url(#goldGrad)" stroke-width="2"/>
+          <circle cx="75" cy="63" r="2.6" fill="url(#goldGrad)"/>
+          <line x1="75" y1="66" x2="75" y2="74" stroke="url(#goldGrad)" stroke-width="2"/>
+
+          <!-- dome -->
+          <path d="M28 78 Q75 54 122 78 Q128 118 75 138 Q22 118 28 78 Z" fill="url(#goldGradSoft)" fill-opacity="0.14" stroke="url(#goldGrad)" stroke-width="2.6"/>
+
+          <!-- repoussé texture arcs -->
+          <path d="M40 82 Q75 66 110 82" fill="none" stroke="url(#goldGrad)" stroke-width="1" opacity="0.55"/>
+          <path d="M35 92 Q75 100 115 92" fill="none" stroke="url(#goldGrad)" stroke-width="1" opacity="0.45"/>
+          <path d="M40 104 Q75 122 110 104" fill="none" stroke="url(#goldGrad)" stroke-width="1" opacity="0.4"/>
+
+          <!-- rim gemstones -->
+          <circle cx="38" cy="80" r="3.4" fill="url(#rubyGrad)"/>
+          <circle cx="56" cy="66" r="3.4" fill="url(#emeraldGrad)"/>
+          <circle cx="75" cy="61" r="3.6" fill="url(#rubyGrad)"/>
+          <circle cx="94" cy="66" r="3.4" fill="url(#emeraldGrad)"/>
+          <circle cx="112" cy="80" r="3.4" fill="url(#rubyGrad)"/>
+
+          <!-- centre drop stone -->
+          <circle cx="75" cy="128" r="6.5" fill="url(#emeraldGrad)" stroke="url(#goldGrad)" stroke-width="1.6"/>
+
+          <!-- pearl fringe -->
+          <g stroke="url(#goldGrad)" stroke-width="1.4">
+            <line x1="40" y1="120" x2="34" y2="158"/>
+            <line x1="54" y1="130" x2="49" y2="176"/>
+            <line x1="68" y1="135" x2="65" y2="192"/>
+            <line x1="82" y1="135" x2="85" y2="192"/>
+            <line x1="96" y1="130" x2="101" y2="176"/>
+            <line x1="110" y1="120" x2="116" y2="158"/>
+          </g>
+
+          <circle cx="34" cy="162" r="4.6" fill="url(#pearlGrad)"/>
+          <circle cx="49" cy="180" r="5" fill="url(#pearlGrad)"/>
+          <circle cx="65" cy="197" r="5.6" fill="url(#pearlGrad)"/>
+          <circle cx="85" cy="197" r="5.6" fill="url(#pearlGrad)"/>
+          <circle cx="101" cy="180" r="5" fill="url(#pearlGrad)"/>
+          <circle cx="116" cy="162" r="4.6" fill="url(#pearlGrad)"/>
+
+          <circle cx="65" cy="205" r="2.2" fill="url(#rubyGrad)"/>
+          <circle cx="85" cy="205" r="2.2" fill="url(#emeraldGrad)"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="brand-footer">Est. in gold &amp; heritage</div>
+  </div>
+
+  <!-- RIGHT: FORM PANEL -->
+  <div class="form-panel">
+
+    <div id="loginState">
+      <div class="form-head">
+        <h1>Welcome back</h1>
+        <p>Sign in to continue to your Jumka Luxe account.</p>
+      </div>
+
+      <form id="loginForm" novalidate>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <div class="input-shell" id="emailShell">
+            <input type="text" id="email" name="email" placeholder="you@example.com" autocomplete="email">
+            <svg class="status-icon" id="emailIconValid" viewBox="0 0 20 20" fill="none"><path d="M4 10.5l3.5 3.5L16 6" stroke="#a3925a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg class="status-icon" id="emailIconInvalid" viewBox="0 0 20 20" fill="none"><path d="M6 6l8 8M14 6l-8 8" stroke="#c96a5f" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <div class="error-msg" id="emailError"></div>
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="input-shell" id="passShell">
+            <input type="password" id="password" name="password" placeholder="Enter your password" autocomplete="current-password">
+            <button type="button" class="toggle-pass" id="togglePass" aria-label="Show password">
+              <svg viewBox="0 0 24 24" fill="none" id="eyeIcon"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.6"/></svg>
+            </button>
+          </div>
+          <div class="strength-row" id="strengthRow">
+            <div class="strength-seg" id="seg1"></div>
+            <div class="strength-seg" id="seg2"></div>
+            <div class="strength-seg" id="seg3"></div>
+          </div>
+          <div class="strength-label" id="strengthLabel">&nbsp;</div>
+          <div class="error-msg" id="passError"></div>
+        </div>
+
+        <div class="row-between">
+          <label class="remember">
+            <input type="checkbox" id="remember">
+            Remember me
+          </label>
+          <a href="#" class="forgot">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="submit-btn" id="submitBtn" disabled>Sign In</button>
+
+        <p class="switch-line">New to Jumka Luxe? <a href="#">Create an account</a></p>
+      </form>
+    </div>
+
+    <div class="success-view" id="successView">
+      <svg width="52" height="52" viewBox="0 0 52 52" fill="none">
+        <circle cx="26" cy="26" r="24" stroke="#a3925a" stroke-width="1.6"/>
+        <path d="M15 27l7 7 15-15" stroke="#a3925a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <h2>Welcome back</h2>
+      <p>You're signed in to Jumka Luxe. Redirecting you to your collection.</p>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
